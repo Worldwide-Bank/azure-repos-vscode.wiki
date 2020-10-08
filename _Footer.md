@@ -1,0 +1,1 @@
+Worldwide Bank Institution; APACGAMONDE BANK, All Rights Reserved
